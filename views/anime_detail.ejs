@@ -1,0 +1,23 @@
+<!Doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title><%= data.title %></title>
+</head>
+<body>
+  <h2><%= data.title %>の詳細</h2>
+  <table>
+    <tr><th>項目</th><th>データ</th></tr>
+    <tr><td>ID</td><td><%= data.id %></td></tr>
+    <tr><td>タイトル</td><td><%= data.title %></td></tr>
+    <tr><td>放送時期</td><td><%= data.season %></td></tr>
+    <tr><td>制作会社</td><td><%= data.studio %></td></tr>
+    <tr><td>全話数</td><td><%= data.episodes %></td></tr>
+    <tr><td>見た話数</td><td><%= data.watched %></td></tr>
+    <tr><td>自分の評価（1〜5）</td><td><%= data.rating %></td></tr>
+  </table>
+  <a href="/anime/edit/<%= id %>">編集</a>
+  <a href="/anime/delete/<%= id %>">削除</a>
+  <a href="/anime">一覧に戻る</a>
+</body>
+</html>

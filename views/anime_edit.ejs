@@ -1,0 +1,23 @@
+<!Doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title><%= data.title %></title>
+</head>
+<body>
+  <h2><%= data.title %>の編集</h2>
+  <form action="/anime/update/<%= id %>" method="POST">
+    <table>
+      <tr><th>項目</th><th>データ</th></tr>
+      <tr><td>タイトル</td><td><input type="text" name="title" value="<%= data.title %>" required></td></tr>
+      <tr><td>放送時期</td><td><input type="text" name="season" value="<%= data.season %>"></td></tr>
+      <tr><td>制作会社</td><td><input type="text" name="studio" value="<%= data.studio %>"></td></tr>
+      <tr><td>全話数</td><td><input type="number" min="0" name="episodes" value="<%= data.episodes %>" required></td></tr>
+      <tr><td>見た話数</td><td><input type="number" min="0" name="watched" value="<%= data.watched %>" required></td></tr>
+      <tr><td>自分の評価（1〜5）</td><td><input type="number" min="1" max="5" name="rating" value="<%= data.rating %>" required></td></tr>
+    </table>
+    <input type="submit" value="登録">
+  </form>
+  <a href="/anime">一覧に戻る</a>
+</body>
+</html>

@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <title>アニメを追加する</title>
+</head>
+<body>
+    <h2>アニメを追加する</h2>
+    <form action="/anime" method="POST">
+        <label for="title">タイトル</label>
+        <input type="text" name="title" id="title" required><br>
+        <label for="season">放送時期</label>
+        <input type="text" name="season" id="season"><br>
+        <label for="studio">制作会社</label>
+        <input type="text" name="studio" id="studio"><br>
+        <label for="episodes">全話数</label>
+        <input type="number" min="0" name="episodes" id="episodes" required><br>
+        <label for="watched">見た話数</label>
+        <input type="number" min="0" name="watched" id="watched" required><br>
+        <label for="rating">自分の評価（1〜5）</label>
+        <input type="number" min="1" max="5" name="rating" id="rating" required><br>
+        <input type="submit" value="登録">
+    </form>
+    <a href="/anime">一覧に戻る</a>
+</body>
+</html>

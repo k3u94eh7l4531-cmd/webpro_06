@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <title>キャラクターを追加する</title>
+</head>
+<body>
+    <h2>キャラクターを追加する</h2>
+    <form action="/chara" method="POST">
+        <label for="name">名前</label>
+        <input type="text" name="name" id="name" required><br>
+        <label for="work">登場作品</label>
+        <input type="text" name="work" id="work" required><br>
+        <label for="voice">声優</label>
+        <input type="text" name="voice" id="voice"><br>
+        <label for="birthday">誕生日</label>
+        <input type="text" name="birthday" id="birthday"><br>
+        <label for="point">好きなポイント</label>
+        <input type="text" name="point" id="point"><br>
+        <input type="submit" value="登録">
+    </form>
+    <a href="/chara">一覧に戻る</a>
+</body>
+</html>
