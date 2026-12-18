@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <title>ゲームを追加する</title>
+</head>
+<body>
+    <h2>ゲームを追加する</h2>
+    <form action="/game" method="POST">
+        <label for="title">タイトル</label>
+        <input type="text" name="title" id="title" required><br>
+        <label for="hard">機種</label>
+        <input type="text" name="hard" id="hard" required><br>
+        <label for="genre">ジャンル</label>
+        <input type="text" name="genre" id="genre"><br>
+        <label for="release">発売日</label>
+        <input type="date" name="release" id="release"><br>
+        <label for="rating">おすすめ度（1〜5）</label>
+        <input type="number" name="rating" id="rating" min="1" max="5" required><br>
+        <label for="point">好きなポイント</label>
+        <input type="text" name="point" id="point"><br>
+        <input type="submit" value="登録">
+    </form>
+    <a href="/game">一覧に戻る</a>
+</body>
+</html>
