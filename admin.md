@@ -7,7 +7,7 @@
 
 項目 | 内容
 -|-
-OS | macOS（Windows，Linuxでも動作する）
+OS | macOS（Node.jsが動作すればWindows，Linuxでも動作する見込みだが，未確認）
 必要なソフトウェア | Node.js，npm，git
 使用するポート | 8080番
 使用するパッケージ | express，ejs（`package.json` に記載）
