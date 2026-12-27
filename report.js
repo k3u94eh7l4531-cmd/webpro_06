@@ -71,7 +71,12 @@ app.post("/game/update/:number", (req, res) => {
 app.post("/game", (req, res) => {
   // 本来ならここにDBとのやり取りが入る
   // 今ある一番大きいIDの次の番号にする（削除しても重ならないように）
-  const id = game.length > 0 ? Math.max( ...game.map( g => g.id ) ) + 1 : 1;
+  let id;
+  if( game.length > 0 ) {
+    id = Math.max( ...game.map( g => g.id ) ) + 1;
+  } else {
+    id = 1;
+  }
   const title = req.body.title;
   const hard = req.body.hard;
   const genre = req.body.genre;
@@ -148,7 +153,12 @@ app.post("/anime/update/:number", (req, res) => {
 app.post("/anime", (req, res) => {
   // 本来ならここにDBとのやり取りが入る
   // 今ある一番大きいIDの次の番号にする（削除しても重ならないように）
-  const id = anime.length > 0 ? Math.max( ...anime.map( x => x.id ) ) + 1 : 1;
+  let id;
+  if( anime.length > 0 ) {
+    id = Math.max( ...anime.map( x => x.id ) ) + 1;
+  } else {
+    id = 1;
+  }
   const title = req.body.title;
   const season = req.body.season;
   const studio = req.body.studio;
@@ -224,7 +234,12 @@ app.post("/chara/update/:number", (req, res) => {
 app.post("/chara", (req, res) => {
   // 本来ならここにDBとのやり取りが入る
   // 今ある一番大きいIDの次の番号にする（削除しても重ならないように）
-  const id = chara.length > 0 ? Math.max( ...chara.map( x => x.id ) ) + 1 : 1;
+  let id;
+  if( chara.length > 0 ) {
+    id = Math.max( ...chara.map( x => x.id ) ) + 1;
+  } else {
+    id = 1;
+  }
   const name = req.body.name;
   const work = req.body.work;
   const voice = req.body.voice;
